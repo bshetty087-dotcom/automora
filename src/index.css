@@ -1,0 +1,486 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+  background: #070711;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: #070711;
+  color: #ffffff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(7, 7, 17, 0.85);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.nav-container {
+  width: min(1180px, 90%);
+  height: 75px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #aaaabd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-links a:last-child {
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+  color: white;
+  font-weight: 700;
+}
+
+/* HERO */
+
+#home {
+  position: relative;
+  min-height: 100vh;
+  padding: 160px 5% 100px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 70px;
+  overflow: hidden;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  top: 50px;
+  left: -250px;
+  background: #7c3aed;
+  opacity: 0.18;
+  filter: blur(140px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+#home::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  right: -200px;
+  bottom: -100px;
+  background: #06b6d4;
+  opacity: 0.15;
+  filter: blur(140px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+#home h1 {
+  font-size: clamp(48px, 6vw, 78px);
+  line-height: 1.02;
+  letter-spacing: -4px;
+}
+
+#home > div:first-child > p:first-child {
+  display: inline-block;
+  padding: 8px 15px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: 100px;
+  background: rgba(139, 92, 246, 0.08);
+  color: #c4b5fd;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+#home > div:first-child > p:nth-of-type(2) {
+  max-width: 600px;
+  margin: 28px 0;
+  color: #a1a1b5;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+#home > div:first-child > div {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+#home > div:first-child > div a {
+  padding: 15px 24px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+#home > div:first-child > div a:first-child {
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+}
+
+#home > div:first-child > div a:last-child {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* HERO CARD */
+
+#home > div:last-child {
+  padding: 35px;
+  border-radius: 24px;
+  background: rgba(20, 20, 35, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(20px);
+}
+
+#home > div:last-child h2 {
+  margin-bottom: 30px;
+}
+
+#home > div:last-child p {
+  margin: 12px 0;
+  padding: 17px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #c5c5d3;
+}
+
+/* COMMON SECTIONS */
+
+#services,
+#how-it-works,
+#why-us,
+#contact {
+  padding: 110px 5%;
+}
+
+#services > div:first-child,
+#how-it-works > div:first-child {
+  max-width: 720px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+#services > div:first-child p:first-child,
+#how-it-works > div:first-child p:first-child,
+#why-us > div:first-child p:first-child,
+#contact > div:first-child p:first-child {
+  margin-bottom: 18px;
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+#services h2,
+#how-it-works h2,
+#why-us h2,
+#contact h2 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+#services > div:first-child p:last-child,
+#how-it-works > div:first-child p:last-child,
+#why-us > div:first-child > p:last-child,
+#contact > div:first-child > p:last-child {
+  margin-top: 22px;
+  color: #a1a1b5;
+  line-height: 1.8;
+}
+
+/* SERVICES */
+
+#services {
+  background: #0a0a14;
+}
+
+#services > div:last-child {
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+#services > div:last-child > div {
+  padding: 35px;
+  min-height: 240px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.025);
+  transition: 0.3s;
+}
+
+#services > div:last-child > div:hover {
+  transform: translateY(-7px);
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+#services h3 {
+  margin-bottom: 15px;
+}
+
+#services > div:last-child p {
+  color: #858598;
+  line-height: 1.7;
+}
+
+#services > div:last-child a {
+  display: inline-block;
+  margin-top: 25px;
+  color: #a78bfa;
+}
+
+/* HOW IT WORKS */
+
+#how-it-works > div:last-child {
+  max-width: 850px;
+  margin: auto;
+}
+
+#how-it-works > div:last-child > div {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 30px;
+  padding: 35px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#how-it-works span {
+  font-size: 32px;
+  font-weight: 800;
+  color: #8b5cf6;
+}
+
+#how-it-works h3 {
+  margin-bottom: 10px;
+}
+
+#how-it-works > div:last-child p {
+  color: #858598;
+  line-height: 1.7;
+}
+
+/* WHY AUTOMORA */
+
+#why-us {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+  background: #0a0a14;
+}
+
+#why-us > div:last-child > div {
+  padding: 25px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+#why-us > div:last-child p {
+  color: #858598;
+  line-height: 1.6;
+}
+
+/* CONTACT */
+
+#contact {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+
+#contact form {
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#contact form > div {
+  margin-bottom: 20px;
+}
+
+#contact label {
+  display: block;
+  margin-bottom: 8px;
+  color: #c5c5d3;
+  font-size: 13px;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  outline: none;
+  background: rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+#contact textarea {
+  resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: #8b5cf6;
+}
+
+#contact button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 700;
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+}
+
+#contact form > p {
+  margin-top: 15px;
+  color: #4ade80;
+  text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 55px 5% 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer > div:first-child {
+  max-width: 1180px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+footer > div:first-child > div:last-child {
+  display: flex;
+  gap: 25px;
+  color: #858598;
+}
+
+footer > div:last-child {
+  max-width: 1180px;
+  margin: 50px auto 0;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: #555565;
+  font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+  #home,
+  #why-us,
+  #contact {
+    grid-template-columns: 1fr;
+  }
+
+  #services > div:last-child {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  #home,
+  #services,
+  #how-it-works,
+  #why-us,
+  #contact {
+    padding: 80px 5%;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  #home h1 {
+    font-size: 48px;
+  }
+
+  #services > div:last-child {
+    grid-template-columns: 1fr;
+  }
+
+  #how-it-works > div:last-child > div {
+    grid-template-columns: 60px 1fr;
+    gap: 15px;
+  }
+
+  footer > div:first-child,
+  footer > div:last-child {
+    flex-direction: column;
+  }
+}
