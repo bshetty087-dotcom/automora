@@ -25,8 +25,7 @@ function Contact() {
         <div>
           <p>Email us</p>
 
-          <a href="mailto:hello@automora.ai">
-            hello@automora.ai
+          <a href="mailto:bshetty087@gmail.com">
           </a>
         </div>
       </div>
