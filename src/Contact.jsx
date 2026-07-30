@@ -26,6 +26,7 @@ function Contact() {
           <p>Email us</p>
 
           <a href="mailto:bshetty087@gmail.com">
+             📧 bshetty087@gmail.com
           </a>
         </div>
       </div>
